@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>202twozerotwo</title>
+  <meta name="description" content="Yerin Lee (202) · Painter & Picture Book Author-Illustrator in Seoul. 100% Hand-made · NO AI." />
+  <style>
+    :root {
+      --bg: #f6f3ec;
+      --surface: #ffffff;
+      --ink: #1b1a18;
+      --muted: #6c675d;
+      --border: rgba(27, 26, 24, 0.09);
+      --accent: #1b1a18;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+      background:
+        radial-gradient(circle at 12% 8%, rgba(244, 196, 48, 0.16), transparent 34%),
+        radial-gradient(circle at 88% 12%, rgba(29, 78, 216, 0.12), transparent 32%),
+        radial-gradient(circle at 80% 90%, rgba(217, 65, 54, 0.10), transparent 34%),
+        var(--bg);
+      color: var(--ink);
+      display: flex;
+      justify-content: center;
+      padding: 44px 18px 60px;
+    }
+    .wrap {
+      width: 100%;
+      max-width: 440px;
+      text-align: center;
+    }
+    .avatar-ring {
+      width: 102px;
+      height: 102px;
+      margin: 0 auto 14px;
+      padding: 3px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #f4c430, #d94136, #1d4ed8);
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.10);
+    }
+    .avatar-ring img {
+      width: 100%;
+      height: 100%;
+      display: block;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid var(--bg);
+      background: #fff;
+    }
+    h1 {
+      margin: 0;
+      font-size: 21px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+    .handle {
+      margin: 3px 0 10px;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--muted);
+    }
+    .bio {
+      margin: 0 0 12px;
+      font-size: 14px;
+      line-height: 1.5;
+      color: #3a3731;
+    }
+    .badge {
+      display: inline-block;
+      margin-bottom: 24px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: rgba(27, 26, 24, 0.07);
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      color: #2f2d28;
+    }
+    .links {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    a.link-btn {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      min-height: 58px;
+      padding: 12px 50px;
+      border-radius: 999px;
+      background: var(--surface);
+      color: var(--ink);
+      text-decoration: none;
+      font-size: 15px;
+      font-weight: 700;
+      border: 1px solid var(--border);
+      box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
+      transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+    }
+    a.link-btn:hover {
+      transform: translateY(-2px) scale(1.01);
+      box-shadow: 0 10px 22px rgba(0, 0, 0, 0.08);
+      border-color: rgba(27, 26, 24, 0.25);
+    }
+    a.link-btn.primary {
+      background: var(--accent);
+      color: #f7f5f0;
+      border-color: var(--accent);
+    }
+    .ico {
+      position: absolute;
+      left: 16px;
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(27, 26, 24, 0.06);
+      font-size: 14px;
+    }
+    a.link-btn.primary .ico {
+      background: rgba(255, 255, 255, 0.16);
+    }
+    .arr {
+      position: absolute;
+      right: 18px;
+      font-size: 15px;
+      opacity: 0.45;
+    }
+    .btn-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.25;
+    }
+    .btn-sub {
+      font-size: 11.5px;
+      font-weight: 500;
+      opacity: 0.62;
+    }
+    .socials {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 22px;
+    }
+    .copy-btn {
+      border: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.8);
+      color: var(--ink);
+      border-radius: 999px;
+      padding: 8px 14px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .footer {
+      margin-top: 26px;
+      font-size: 11.5px;
+      color: #8c867a;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="avatar-ring">
+      <img src="avatar.jpg" alt="Yerin Lee (202)" />
+    </div>
+    <h1>202 · Yerin Lee</h1>
+    <div class="handle">@202twozerotwo</div>
+    <p class="bio">Painter &amp; Picture Book Author-Illustrator<br />Oil pastel · Acrylic · Seoul</p>
+    <div class="badge">100% HAND-MADE · NO AI</div>
+
+    <nav class="links">
+      <a class="link-btn primary" href="https://202twozerotwo.github.io" target="_blank" rel="noopener">
+        <span class="ico">🌐</span>
+        <span class="btn-text">
+          <span>Portfolio Website</span>
+          <span class="btn-sub">202twozerotwo.github.io</span>
+        </span>
+        <span class="arr">↗</span>
+      </a>
+      <a class="link-btn" href="https://drive.google.com/drive/folders/1JSVN3Du_lLonehqIi2VAerwHAxtJeqsu" target="_blank" rel="noopener">
+        <span class="ico">📚</span>
+        <span class="btn-text">
+          <span>Full Portfolio PDFs</span>
+          <span class="btn-sub">Google Drive Archive</span>
+        </span>
+        <span class="arr">↗</span>
+      </a>
+      <a class="link-btn" href="https://www.linkedin.com/in/202twozerotwo/" target="_blank" rel="noopener">
+        <span class="ico">in</span>
+        <span class="btn-text">
+          <span>LinkedIn</span>
+          <span class="btn-sub">in/202twozerotwo</span>
+        </span>
+        <span class="arr">↗</span>
+      </a>
+      <a class="link-btn" href="https://cara.app/202twozerotwo" target="_blank" rel="noopener">
+        <span class="ico">🎨</span>
+        <span class="btn-text">
+          <span>Cara</span>
+          <span class="btn-sub">NO AI Art Gallery</span>
+        </span>
+        <span class="arr">↗</span>
+      </a>
+      <a class="link-btn" href="https://www.behance.net/202twozerotwo" target="_blank" rel="noopener">
+        <span class="ico">Bē</span>
+        <span class="btn-text">
+          <span>Behance</span>
+          <span class="btn-sub">Case Studies</span>
+        </span>
+        <span class="arr">↗</span>
+      </a>
+      <a class="link-btn" href="https://www.instagram.com/202twozerotwo/" target="_blank" rel="noopener">
+        <span class="ico">📷</span>
+        <span class="btn-text">
+          <span>Instagram</span>
+          <span class="btn-sub">@202twozerotwo</span>
+        </span>
+        <span class="arr">↗</span>
+      </a>
+      <a class="link-btn" href="mailto:leeyl22i@pati.kr">
+        <span class="ico">✉</span>
+        <span class="btn-text">
+          <span>Email</span>
+          <span class="btn-sub">leeyl22i@pati.kr</span>
+        </span>
+        <span class="arr">↗</span>
+      </a>
+    </nav>
+
+    <div class="socials">
+      <button class="copy-btn" type="button" id="copyEmail">Copy email address</button>
+    </div>
+
+    <div class="footer">© 202twozerotwo · Seoul</div>
+  </main>
+  <script>
+    const btn = document.getElementById('copyEmail');
+    btn.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText('leeyl22i@pati.kr');
+        btn.textContent = 'Copied! leeyl22i@pati.kr';
+        setTimeout(() => { btn.textContent = 'Copy email address'; }, 2200);
+      } catch (e) {
+        btn.textContent = 'leeyl22i@pati.kr';
+      }
+    });
+  </script>
+</body>
+</html>
