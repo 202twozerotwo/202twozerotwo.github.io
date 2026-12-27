@@ -27,11 +27,11 @@
       color: var(--ink);
       display: flex;
       justify-content: center;
-      padding: 44px 18px 60px;
+      padding: 48px 18px 64px;
     }
     .wrap {
       width: 100%;
-      max-width: 440px;
+      max-width: 420px;
       text-align: center;
     }
     .avatar-ring {
@@ -124,7 +124,8 @@
       align-items: center;
       justify-content: center;
       background: rgba(27, 26, 24, 0.06);
-      font-size: 14px;
+      font-size: 13.5px;
+      font-weight: 800;
     }
     a.link-btn.primary .ico {
       background: rgba(255, 255, 255, 0.16);
@@ -145,21 +146,26 @@
       font-weight: 500;
       opacity: 0.62;
     }
-    .socials {
+    .contact-row {
       display: flex;
       justify-content: center;
       gap: 10px;
       margin-top: 22px;
+      flex-wrap: wrap;
     }
-    .copy-btn {
+    .pill {
       border: 1px solid var(--border);
-      background: rgba(255, 255, 255, 0.8);
+      background: rgba(255, 255, 255, 0.85);
       color: var(--ink);
       border-radius: 999px;
-      padding: 8px 14px;
+      padding: 9px 15px;
       font-size: 12.5px;
       font-weight: 600;
       cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
     }
     .footer {
       margin-top: 26px;
@@ -190,16 +196,16 @@
       <a class="link-btn" href="https://drive.google.com/drive/folders/1JSVN3Du_lLonehqIi2VAerwHAxtJeqsu" target="_blank" rel="noopener">
         <span class="ico">📚</span>
         <span class="btn-text">
-          <span>Full Portfolio PDFs</span>
+          <span>Full PDF Portfolio</span>
           <span class="btn-sub">Google Drive Archive</span>
         </span>
         <span class="arr">↗</span>
       </a>
-      <a class="link-btn" href="https://www.linkedin.com/in/202twozerotwo/" target="_blank" rel="noopener">
-        <span class="ico">in</span>
+      <a class="link-btn" href="https://www.behance.net/202twozerotwo" target="_blank" rel="noopener">
+        <span class="ico">Bē</span>
         <span class="btn-text">
-          <span>LinkedIn</span>
-          <span class="btn-sub">in/202twozerotwo</span>
+          <span>Behance</span>
+          <span class="btn-sub">Picture Book &amp; Series Case Studies</span>
         </span>
         <span class="arr">↗</span>
       </a>
@@ -211,34 +217,19 @@
         </span>
         <span class="arr">↗</span>
       </a>
-      <a class="link-btn" href="https://www.behance.net/202twozerotwo" target="_blank" rel="noopener">
-        <span class="ico">Bē</span>
+      <a class="link-btn" href="https://www.linkedin.com/in/202twozerotwo/" target="_blank" rel="noopener">
+        <span class="ico">in</span>
         <span class="btn-text">
-          <span>Behance</span>
-          <span class="btn-sub">Case Studies</span>
-        </span>
-        <span class="arr">↗</span>
-      </a>
-      <a class="link-btn" href="https://www.instagram.com/202twozerotwo/" target="_blank" rel="noopener">
-        <span class="ico">📷</span>
-        <span class="btn-text">
-          <span>Instagram</span>
-          <span class="btn-sub">@202twozerotwo</span>
-        </span>
-        <span class="arr">↗</span>
-      </a>
-      <a class="link-btn" href="mailto:leeyl22i@pati.kr">
-        <span class="ico">✉</span>
-        <span class="btn-text">
-          <span>Email</span>
-          <span class="btn-sub">leeyl22i@pati.kr</span>
+          <span>LinkedIn</span>
+          <span class="btn-sub">Profile &amp; Credentials</span>
         </span>
         <span class="arr">↗</span>
       </a>
     </nav>
 
-    <div class="socials">
-      <button class="copy-btn" type="button" id="copyEmail">Copy email address</button>
+    <div class="contact-row">
+      <a class="pill" href="mailto:leeyl22i@pati.kr">✉ Email</a>
+      <button class="pill" type="button" id="copyEmail">Copy email</button>
     </div>
 
     <div class="footer">© 202twozerotwo · Seoul</div>
@@ -248,8 +239,8 @@
     btn.addEventListener('click', async () => {
       try {
         await navigator.clipboard.writeText('leeyl22i@pati.kr');
-        btn.textContent = 'Copied! leeyl22i@pati.kr';
-        setTimeout(() => { btn.textContent = 'Copy email address'; }, 2200);
+        btn.textContent = 'Copied!';
+        setTimeout(() => { btn.textContent = 'Copy email'; }, 2000);
       } catch (e) {
         btn.textContent = 'leeyl22i@pati.kr';
       }
